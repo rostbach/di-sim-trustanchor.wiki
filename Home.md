@@ -1,6 +1,6 @@
 Welcome to the di-sim-trustanchor wiki!
 
-Work is done with org-mode, which allows some automation and GTD management + hierarchy. Document is exported from org to latex and finally to PDF References use bibtex. Images has been drawn with ditaa-tool from ASCII art images.
+Work is done with org-mode, which allows some automation, GTD management, and hierarchy. Document is exported from org to latex and automatically to PDF. Referencing uses bibtex. Images have been drawn with dia or using ditaa ASCII art.
 
 ### As of October 2nd, 
 there still is work to do 
